@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#101018"><meta name="description" content="Guía personal de estilo, cabello, outfits y cuidado personal.">
+<link rel="manifest" href="manifest.webmanifest"><link rel="icon" href="icon.svg" type="image/svg+xml">
+<title>Glow Up AI</title><link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header class="topbar"><div class="brandmark">✦</div><div><h1>Glow Up AI</h1><p>Tu estilo, a tu manera</p></div><span class="beta">ESTABLE</span></header>
+<main>
+<section class="hero"><p class="eyebrow">TU ESPACIO PERSONAL</p><h2>Tu estilo.<br><span>Tus decisiones.</span></h2><p>Explora ideas para cabello, outfits y cuidado personal sin compararte con nadie.</p></section>
+<section class="panel" aria-labelledby="scanner-title"><div class="section-heading"><div><p class="eyebrow">01 / FOTO</p><h2 id="scanner-title">Vista previa de estilo</h2></div><span class="emoji">📸</span></div>
+<p class="muted">Selecciona una foto para verla aquí. La imagen permanece en tu dispositivo. Esta versión no usa IA ni evalúa tu rostro: te ayuda a organizar tus ideas.</p>
+<label class="upload" for="photo">＋ Elegir foto</label><input id="photo" type="file" accept="image/*" hidden>
+<div class="preview-wrap" id="previewWrap" hidden><img id="preview" alt="Vista previa de la foto seleccionada"><button id="removePhoto" class="text-button" type="button">Quitar foto</button></div>
+<div class="field"><label for="hair">Tipo de cabello</label><select id="hair"><option value="ondulado">Ondulado</option><option value="liso">Liso</option><option value="rizado">Rizado</option><option value="afro">Afro / muy rizado</option><option value="otro">Otro / no estoy seguro</option></select></div>
+<div class="field"><label for="vibe">Estilo que te gusta</label><select id="vibe"><option value="formal" selected>Formal</option><option value="casual">Casual</option><option value="deportivo">Deportivo</option><option value="minimalista">Minimalista</option><option value="clasico">Clásico</option></select></div>
+<button id="buildPlan" class="primary" type="button">Crear mi guía de estilo</button><div id="plan" class="result" aria-live="polite"></div>
+</section>
+<section class="grid">
+<article class="tile"><span class="tile-icon">💈</span><p class="eyebrow">02 / CABELLO</p><h3>Ideas de peinados</h3><p>Referencias para conversar con tu barbero.</p><button class="secondary" data-panel="hairIdeas">Explorar</button><div class="extra" id="hairIdeas" hidden>Para cabello ondulado: low taper con textura arriba, capas suaves o un corte medio con movimiento. Lleva una referencia y consulta qué mantenimiento requiere.</div></article>
+<article class="tile"><span class="tile-icon">👔</span><p class="eyebrow">03 / OUTFITS</p><h3>Estilo formal</h3><p>Combinaciones elegantes para ocasiones especiales.</p><button class="secondary" data-panel="outfitIdeas">Explorar</button><div class="extra" id="outfitIdeas" hidden>Combina camisa de botones, pantalón de vestir o chino y zapatos formales. Para un evento, puedes añadir un blazer. Prueba tonos azul marino, blanco, gris y beige; cuida que las prendas estén limpias y bien ajustadas.</div></article>
+<article class="tile"><span class="tile-icon">🧴</span><p class="eyebrow">04 / CUIDADO</p><h3>Rutina básica</h3><p>Hábitos sencillos que puedes mantener.</p><button class="secondary" data-panel="careIdeas">Explorar</button><div class="extra" id="careIdeas" hidden>Por la mañana: limpieza suave, hidratante y protector solar. Por la noche: limpieza e hidratante. Introduce productos nuevos poco a poco.</div></article>
+</section>
+<section class="panel daily"><p class="eyebrow">05 / RECORDATORIO</p><h2>Consejo del día ✨</h2><p id="dailyTip">Un buen estilo no depende de seguir todas las tendencias: elige lo que te resulte cómodo y auténtico.</p><button id="newTip" class="secondary" type="button">Otro consejo</button></section>
+<p class="privacy">🔒 Privacidad: la foto se muestra localmente y no se sube a ningún servidor.</p>
+</main><footer>Glow Up AI · Versión estable 1.1</footer><script src="app.js" defer></script>
+</body></html>
